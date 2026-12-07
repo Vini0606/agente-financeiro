@@ -94,7 +94,7 @@ data/
 
 ```python
 import asyncio
-from main import FinancialExpenseAgent
+from agents import FinancialExpenseAgent
 
 async def main():
     # Criar agente
@@ -153,6 +153,16 @@ asyncio.run(main())
 
 ## 🔐 Configuração
 
+### Instalação
+
+Requer Python 3.11 ou mais recente.
+
+```bash
+pip install -e .
+# ou, com uv:
+uv sync
+```
+
 ### Variáveis de Ambiente
 
 ```bash
@@ -185,7 +195,7 @@ Cada despesa armazenada tem a estrutura:
 Execute o arquivo principal para testar o agente:
 
 ```bash
-python main.py
+python agents.py
 ```
 
 Isso executará 3 testes demonstrando:
@@ -209,4 +219,4 @@ Isso executará 3 testes demonstrando:
 
 ## 📜 Licença
 
-MIT
+MIT. Veja o arquivo [LICENSE](LICENSE).
